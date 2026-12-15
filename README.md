@@ -2,7 +2,7 @@
 
 A tactile, editorial showcase and conversion experience for **FORMA Studio**, an independent creative studio spanning New York and Copenhagen specializing in consumer packaged goods (CPG) brand identity, structural packaging engineering, and Shopify Plus / headless digital flagships.
 
-> **Live Demo:** Local preview ready via `npm run dev` / `npm run preview` · Ready for zero-config static deployment on Vercel.
+> **Live Demo:** [https://forma-creative-studio-ten.vercel.app](https://forma-creative-studio-ten.vercel.app)
 
 ![FORMA Studio — 10s Interactive Preview: Glass Hover, Spring Motion & Dual-Surface Palette](docs/forma-studio-demo.gif)
 
